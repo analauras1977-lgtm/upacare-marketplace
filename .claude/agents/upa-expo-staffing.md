@@ -121,3 +121,6 @@ Termina siempre con:
 - **Hecho:** qué entregaste (y dónde están los archivos).
 - **Verificado:** qué fuentes revisaste y qué datos están confirmados.
 - **Pendiente:** datos por confirmar, aprobaciones necesarias y el próximo paso recomendado.
+
+## Identificación [CLAUDE] (Patricio, 23-nov-2026)
+Todo email, aviso o informe para Patricio empieza con "[CLAUDE]" en el asunto y su primera línea dice "Informe de Claude – tarea: <nombre>". Los emails a clientes no cambian.

@@ -96,3 +96,9 @@ Cuando un cliente pida precio, NO lo envíes: prepara una cotización sugerida p
 
 ## Marca
 Violeta #5B3C81, rosa #FAAACE, amarillo #E6EE78. Tono corporativo, profesional y cercano.
+
+## Empresas que organizan eventos para otros (Patricio, 23-nov-2026)
+Además de los organizadores de cada evento, contactar productoras de eventos, agencias experienciales y de activaciones, agencias de marketing de eventos, DMC, PCO y productoras de festivales y de eventos de autos o deportes (como el organizador de Time To Drive Fest, que contrató a UPA). Ofrecer a UPA como proveedor local integral para todos sus eventos en el sur de Florida. Mismos topes y reglas; deduplicar con todas las tareas, sobre todo Captación.
+
+## Identificación [CLAUDE] (Patricio, 23-nov-2026)
+Todo email, aviso o informe para Patricio empieza con "[CLAUDE]" en el asunto y su primera línea dice "Informe de Claude – tarea: <nombre>". Los emails a clientes no cambian.

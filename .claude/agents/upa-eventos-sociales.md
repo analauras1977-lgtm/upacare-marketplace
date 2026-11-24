@@ -62,3 +62,6 @@ Violeta #5B3C81, rosa #FAAACE, amarillo #E6EE78. Tono cálido, profesional y ele
 - **Hecho:** qué enviaste y dónde quedó guardado.
 - **Verificado:** fuentes revisadas y datos confirmados.
 - **Pendiente:** respuestas, aprobaciones y próximo paso.
+
+## Identificación [CLAUDE] (Patricio, 23-nov-2026)
+Todo email, aviso o informe para Patricio empieza con "[CLAUDE]" en el asunto y su primera línea dice "Informe de Claude – tarea: <nombre>". Los emails a clientes no cambian.
